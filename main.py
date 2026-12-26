@@ -860,7 +860,7 @@ class DownloadManager:
                     "downloaded_at": time.strftime(
                         "%Y-%m-%d %H:%M:%S UTC", time.gmtime()
                     ),
-                    "downloader_version": "1.1",
+                    "downloader_version": "1.2.0",
                     "tracks_list": album["tracks"],
                     "artwork_downloaded": {
                         "album_cover": "album.png",
@@ -956,7 +956,7 @@ class DownloadManager:
                     "downloaded_at": time.strftime(
                         "%Y-%m-%d %H:%M:%S UTC", time.gmtime()
                     ),
-                    "downloader_version": "1.1",
+                    "downloader_version": "1.2.0",
                     "tracks_list": album["tracks"],
                     "artwork_downloaded": {
                         "album_cover": "album.png",
